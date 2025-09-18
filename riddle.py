@@ -1,9 +1,10 @@
 from fuzzywuzzy import fuzz
 
 class Riddle:
-    def __init__(self,prompt,answer):
+    def __init__(self,prompt,answer,difficulty):
         self.prompt = prompt
         self.answer = answer
+        self.difficulty = difficulty
 
     def check_guess(self,guess):
         #Checks whether a guess is correct.
@@ -28,7 +29,8 @@ if __name__ == "__main__":
     print(r.prompt)
 
     # TODO: print the answer
-  
+    print(r.answer)
 
 
     # TODO: call check_guess() and print the return value
+    print(r.check_guess("guess"))
